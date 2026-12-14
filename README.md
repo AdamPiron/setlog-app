@@ -1,3 +1,3 @@
-# Setlog
+# Setlog has moved
 
-The published files of the Setlog app: https://adampiron.github.io/setlog-app/
+It is now at https://setlogapp.github.io/
